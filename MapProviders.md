@@ -10,4 +10,4 @@ Apply Routes provides
     * (and several others you probably dont need)
   * Microsoft Live maps (Hybrid Satellite and Street)
   * OpenLayers maps (OpenStreetMap, USGS Topo Maps, Yahoo maps and more)
-  * [Geoportail](Geoportail.md) maps
+  * [Geoportail](Geoportail) maps

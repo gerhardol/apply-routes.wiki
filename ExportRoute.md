@@ -1,6 +1,6 @@
 # Introduction #
 
-You can upload a route to a garmin device from the [AR - Routes](ARRoutes.md) view.
+You can upload a route to a garmin device from the [AR - Routes](ApplyRoutes) view.
 
 # Details #
 

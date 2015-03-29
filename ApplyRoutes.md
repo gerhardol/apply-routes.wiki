@@ -4,11 +4,11 @@ The "AR - Apply Route..." menu allows you to add (or replace) the route on an ex
 
 # Details #
 
-First you need a Route to apply. You can create your own from scratch, or use [AR - Create Routes From Activities...](CreateRoutes.md) to create one from an existing activity.
+First you need a Route to apply. You can create your own from scratch, or use [AR - Create Routes From Activities...](CreateRoutes) to create one from an existing activity.
 
 Next, select your activity, and go to "Edit Activity -> AR Apply Route...".
 
-If the activity already has GPS data, you will need to uncheck "Ignore Activities with GPS data" to proceed (to prevent accidently overwriting activities with GPS data).
+If the activity already has GPS data, you will need to uncheck "Ignore Activities with GPS data" to proceed (to prevent accidentally overwriting activities with GPS data).
 
 Choose the route to apply, and any options (see below), then hit OK.
 
